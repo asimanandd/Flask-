@@ -1,0 +1,20 @@
+Four Types of Databases:
+
+1. Relational Databases/ SQL
+- Databases - Tables - Rows - Column
+- MySQL, OracleSQL
+
+2. noSQL Databases/ Document
+- Databases - COllections - Documents
+- MongoDB, CouchDB
+
+3. Graph Databases
+- Databases -  Nodes - Edges
+- NEO4
+
+4. Key-Value Databases
+- Keys and Values
+- Redis, Risk etc
+
+5. Blob Stores
+- Google Docs, Amazon S3,
